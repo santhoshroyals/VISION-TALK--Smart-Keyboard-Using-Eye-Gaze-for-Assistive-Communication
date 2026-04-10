@@ -70,6 +70,8 @@ The main goal of eyegaze detection is to determine where a person is looking, wh
 
 
 - We can easily track both eyes by using gaze detection mechanism as shown in the above figure.
+- ##Author
+- Gilledi Santhosh
 
 
 
